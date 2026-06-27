@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vasu Bhingradiya | Data Science & Analytics</title>
+    <meta name="description" content="Portfolio of Vasu Bhingradiya — Data Science & Analytics enthusiast, MCA student at Dharmasinh Desai University. Skilled in Python, Machine Learning, Data Visualization, and Web Development." />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/vasu-hero.png" />
+
+    <!-- Icons (FontAwesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Scroll Animations (AOS) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Overlay for Mobile Navbar -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container navbar-content">
+        <a href="#home" class="logo"
+          >Vasu <span class="title-accent">Bhingradiya</span></a
+        >
+
+        <button class="mobile-menu-btn" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <button
+              class="theme-toggle"
+              id="themeToggle"
+              aria-label="Toggle Theme"
+            >
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div
+          class="hero-content"
+          data-aos="fade-right"
+          data-aos-duration="1200"
+        >
+          <h1>Hi, I'm <span class="title-accent">Vasu</span></h1>
+          <h2><span class="typed-text"></span></h2>
+          <p>
+            ✨ "I specialize in turning raw data into meaningful insights. 
+            Passionate about Data Science, Machine Learning, and building 
+            intelligent solutions that drive real-world impact."
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary"
+              ><i class="fas fa-chart-bar"></i> View Projects</a
+            >
+            <a
+              href="Resume/Vasu_Bhingradiya_Resume (1).pdf"
+              class="btn btn-outline"
+              target="_blank"
+              download
+              ><i class="fas fa-file-pdf"></i> Download Resume</a
+            >
+          </div>
+        </div>
+
+        <div
+          class="hero-image-wrapper"
+          data-aos="zoom-in-up"
+          data-aos-duration="1200"
+          data-aos-delay="200"
+        >
+          <img
+            src="images/vasu-hero.png"
+            alt="Vasu Bhingradiya"
+            class="hero-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-img-box" data-aos="fade-right">
+            <img src="images/vasu-about.png" alt="Vasu Bhingradiya Profile" />
+          </div>
+
+          <div class="about-text glass-panel" data-aos="fade-left">
+            <p>
+              I'm an <b>MCA student</b> with a deep passion for
+              <b>Data Science</b> and <b>Data Analytics</b>. With a solid
+              foundation from my <b>BCA</b> degree, I am continuously expanding
+              my expertise in modern data technologies, statistical analysis,
+              and machine learning to extract meaningful insights from complex
+              datasets.
+            </p>
+
+            <p>
+              During my BCA at <b>Shree Swaminarayan College of Computer Science</b>,
+              I developed a <b>Tech Learn Platform</b> using <b>PHP</b> — an
+              online courses purchase and learning system that gave me
+              practical exposure to <b>full stack development</b>,
+              <b>database design</b>, and <b>user experience</b>.
+            </p>
+
+            <p>Now, in my MCA journey at <b>Dharmasinh Desai University</b>, I am focusing on:</p>
+            <ul class="about-list">
+              <li>
+                <i class="fas fa-chevron-right title-accent"></i> Mastering
+                <b>Python</b> and <b>SQL</b> for data manipulation
+                and analysis.
+              </li>
+              <li>
+                <i class="fas fa-chevron-right title-accent"></i>
+                <b>Machine Learning</b> and <b>Deep Learning</b> algorithms
+                for predictive modeling and pattern recognition.
+              </li>
+              <li>
+                <i class="fas fa-chevron-right title-accent"></i>
+                <b>Data Visualization</b> using <b>Power BI</b>,
+                <b>Tableau</b>, and <b>Matplotlib</b> to communicate insights
+                effectively.
+              </li>
+            </ul>
+
+            <p>
+              I am enthusiastic about working on <b>real-world data projects</b>,
+              <b>internships</b>, and <b>collaborations</b> that challenge me to
+              solve complex problems using data-driven approaches.
+            </p>
+            <p>
+              Beyond academics, I enjoy exploring <b>new technologies</b>,
+              analyzing <b>trends and patterns</b>, and staying curious about
+              how data shapes the world around us.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Technical Arsenal</h2>
+
+        <div class="skills-grid">
+          <!-- Data Science & ML -->
+          <div
+            class="skill-card glass-panel"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <h3><i class="fas fa-brain"></i> Data Science & ML</h3>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python</span> <span>85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Machine Learning</span> <span>75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="75"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Pandas / NumPy</span> <span>80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="80"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Analytics & Visualization -->
+          <div
+            class="skill-card glass-panel"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <h3><i class="fas fa-chart-pie"></i> Analytics & Visualization</h3>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>SQL / MySQL</span> <span>80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Power BI</span> <span>70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Tableau</span> <span>65%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="65"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Excel / Google Sheets</span> <span>85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="85"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Development & Tools -->
+          <div
+            class="skill-card glass-panel"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <h3><i class="fas fa-laptop-code"></i> Web Dev & Tools</h3>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML / CSS / JS</span> <span>80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PHP</span> <span>70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git / GitHub</span> <span>70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Statistics & Probability</span> <span>75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar" data-value="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline Section -->
+    <section id="education" class="education">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Academic Timeline</h2>
+
+        <div class="edu-grid">
+          <!-- BCA -->
+          <div
+            class="edu-card glass-panel"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="edu-header">
+              <div>
+                <div class="edu-degree">
+                  Bachelor of Computer Applications (BCA)
+                </div>
+                <div class="edu-uni">Maharaja Krishnakumar Bhavnagar University</div>
+                <div class="edu-college">Shree Swaminarayan College of Computer Science</div>
+              </div>
+              <div class="edu-year">2022 - 2025</div>
+            </div>
+
+            <div class="cgpa-pill">Completed</div>
+
+            <p>
+              Completed <b>Bachelor of Computer Applications (BCA)</b> from
+              <b>Shree Swaminarayan College of Computer Science</b>, affiliated with
+              <b>Maharaja Krishnakumar Bhavnagar University</b>. Built a strong foundation in
+              <b>programming (C, C++, PHP)</b>, <b>database management</b>, and
+              <b>web development</b>. Developed a
+              <b>Tech Learn Platform</b> using
+              <b>PHP</b>, gaining hands-on experience
+              in full stack development and online learning systems. Actively participated in
+              academic projects and coding practices, strengthening my
+              <b>problem-solving</b> and <b>analytical skills</b>.
+            </p>
+          </div>
+
+          <!-- MCA -->
+          <div class="edu-card glass-panel" data-aos="fade-up">
+            <div class="edu-header">
+              <div>
+                <div class="edu-degree">
+                  Master of Computer Applications (MCA)
+                </div>
+                <div class="edu-uni">Dharmasinh Desai University</div>
+                <div class="edu-college">
+                  Faculty of Computer Applications
+                </div>
+              </div>
+              <div class="edu-year">2025 - 2027</div>
+            </div>
+
+            <div class="cgpa-pill">Currently Pursuing</div>
+
+            <p>
+              Currently pursuing <b>MCA</b> with a growing specialization in
+              <b>Data Science & Data Analytics</b>. I am actively learning modern
+              technologies such as <b>Python</b>, <b>Machine Learning</b>, and
+              <b>Data Visualization tools</b>, while strengthening my fundamentals in
+              <b>Statistics</b>, <b>Database Systems</b>, and
+              <b>Software Development</b>.
+
+              <br /><br />
+
+              Continuously improving my analytical and coding skills through practice projects,
+              online learning resources, and academic assignments. Focused on
+              building a strong foundation to become a professional
+              <b>Data Scientist</b>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">
+          My Projects
+        </h2>
+
+        <div class="project-grid">
+          <!-- Project 1 - Tech Learn Platform -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-img-wrapper">
+              <img src="projects/tech-learn.png" alt="Tech Learn Platform" />
+            </div>
+            <div class="project-content glass-panel">
+              <h3>Tech Learn Platform</h3>
+              <div class="tech-stack">
+                <span class="tech-pill">PHP</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">HTML/CSS</span>
+                <span class="tech-pill">JavaScript</span>
+              </div>
+              <p>
+                A comprehensive online learning platform built during BCA that
+                enables users to purchase and access online courses. Features
+                include course management, user authentication, payment flow,
+                and a responsive learning interface.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/VasuBhingradiya/Tech-learn"
+                  target="_blank"
+                  class="btn btn-outline"
+                  ><i class="fab fa-github"></i> View Source</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 - Digital School -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-img-wrapper">
+              <img src="projects/digital-school.png" alt="Digital School" />
+            </div>
+            <div class="project-content glass-panel">
+              <h3>Digital School</h3>
+              <div class="tech-stack">
+                <span class="tech-pill">HTML5</span>
+                <span class="tech-pill">CSS3</span>
+                <span class="tech-pill">JavaScript</span>
+              </div>
+              <p>
+                A modern digital school management interface created during
+                MCA Semester 1. Features an intuitive UI for managing
+                school operations, student records, and academic resources
+                with a clean, responsive design.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/VasuBhingradiya/Digital-School"
+                  target="_blank"
+                  class="btn btn-outline"
+                  ><i class="fab fa-github"></i> View Source</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 - Sales Executive Dashboard -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-img-wrapper">
+              <img src="projects/sales-dashboard.png" alt="Sales Executive Dashboard" />
+            </div>
+            <div class="project-content glass-panel">
+              <h3>Sales Executive Dashboard Report</h3>
+              <div class="tech-stack">
+                <span class="tech-pill">Advanced Excel</span>
+                <span class="tech-pill">Data Analysis</span>
+                <span class="tech-pill">Dashboard Design</span>
+              </div>
+              <p>
+                An interactive sales executive dashboard built using Advanced
+                Excel, featuring dynamic charts, pivot tables, KPI tracking,
+                and data-driven insights for sales performance monitoring
+                and decision making.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/VasuBhingradiya/Sales-Executive-Dashboard-Report"
+                  target="_blank"
+                  class="btn btn-outline"
+                  ><i class="fab fa-github"></i> View Source</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Initiate Contact</h2>
+
+        <div
+          class="contact-wrap glass-panel"
+          data-aos="zoom-in-up"
+          data-aos-delay="100"
+        >
+          <div class="contact-info">
+            <h3>Let's build something extraordinary together.</h3>
+            <p>
+              I am actively open to internships, data science projects, and
+              professional opportunities. Let's connect and create impact
+              through data.
+            </p>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <span class="contact-text">Bhavnagar, Gujarat, India</span>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <a href="mailto:vasubhingradiya21@gmail.com" class="contact-text"
+                >vasubhingradiya21@gmail.com</a
+              >
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <a href="tel:+918849437824" class="contact-text"
+                >+91 8849437824</a
+              >
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://www.linkedin.com/in/vasu-bhingradiya"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a
+                href="https://github.com/VasuBhingradiya"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Profile"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="mailto:vasubhingradiya21@gmail.com"
+                rel="noopener noreferrer"
+                aria-label="Send Email"
+              >
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">IDENTITY</label>
+                <input
+                  type="text"
+                  id="name"
+                  class="form-control"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">EMAIL ADDRESS</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="Enter your email address"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">DESIGNATION</label>
+                <input
+                  type="text"
+                  id="subject"
+                  class="form-control"
+                  placeholder="What is this regarding?"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">TRANSMISSION DATA</label>
+                <textarea
+                  id="message"
+                  class="form-control"
+                  placeholder="Type your message here..."
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="button"
+                id="whatsappBtn"
+                class="btn btn-success"
+                style="width: 100%; margin-top: 1rem"
+              >
+                <i class="fab fa-whatsapp fa-lg"></i> Send via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p style="opacity: 0.7">
+          © 2026 Vasu Bhingradiya. Crafted with Passion & Data.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
